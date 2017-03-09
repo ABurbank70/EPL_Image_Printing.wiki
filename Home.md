@@ -9,4 +9,5 @@ ZT\x0A
 P1\x0A
 ```
 + Because the GW command requires BINARY data, you can't view the file with a text editor.  You'll need to use a HEX viewer to see the actual contents
-+ 
++ The image format is pretty specific.  PCX is almost extinct but Gimp or IfranView can export to that type.  The image should report `Colors: 2   (1 BitsPerPixel)`.  GRAYSCALE won't work, thermal printers only have 1 shade of gray.
++ It's possible some of the image (the last column of pixels) will get chopped if it doesn't end in a proper byte
