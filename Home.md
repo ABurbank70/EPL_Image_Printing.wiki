@@ -1,4 +1,4 @@
-# EPL2 language
+# EPL2 Tips
 
 + The Eltron or Zebra printer needs to be installed with a RAW driver/queue.  If stuff doesn't print right, check that first.
 + Each command sent to the printer needs to end with a LINEFEED only (\x0A).  You can't just use '\n' or '\r'
