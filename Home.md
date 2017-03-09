@@ -14,5 +14,5 @@ P1\x0A
 + If you don't set `$GW_x` and `$GW_y` the module returns a complete test label to print (which is probably not what you want).  Be sure to set both variables to return only the binary data from the image to insert into your EPL2 command.
 
 ## Requires
-+Image::Magick, but `apt-get install perlmagick` is probably easier then trying to build it via CPAN
++ Image::Magick, but `apt-get install perlmagick` is probably easier then trying to build it via CPAN
 
